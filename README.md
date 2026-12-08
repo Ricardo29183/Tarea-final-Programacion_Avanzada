@@ -16,7 +16,7 @@ Trabajo en equipo sobre algoritmos genéticos. Incluye una presentación con los
 
 | Archivo | Descripción |
 |---|---|
-| `TRABAJO_completo.pptx` | Presentación sobre algoritmos genéticos. |
+| `TRABAJO_completo (1).pptx` | Presentación sobre algoritmos genéticos. |
 | `resumen_algoritmos_geneticos.md` | Resumen general y detallado de los conceptos teóricos. |
 
 ## Presentación
