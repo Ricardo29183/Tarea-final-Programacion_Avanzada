@@ -6,6 +6,7 @@ Trabajo en equipo sobre algoritmos genéticos. Incluye una presentación con los
 
 **Asignatura:** Programación Avanzada  
 **Docente:** Jesús Alejandro Flores Hernández
+
 **Integrantes:**
 
 - Raul Eduardo Covarrubias Ballester - 220952 
