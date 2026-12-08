@@ -38,7 +38,7 @@ La presentación (`TRABAJO_completo (1).pptx`) tiene 15 diapositivas y se divide
 
 ## Resumen teórico
 
-El archivo `resumen_algoritmos_geneticos.md` explica con detalle los conceptos que pide la tarea:
+El archivo `resumen_algoritmos_geneticos.md` explica con detalle los conceptos:
 
 1. Población
 2. Individuo / cromosoma
