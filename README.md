@@ -49,8 +49,3 @@ El archivo `resumen_algoritmos_geneticos.md` explica con detalle los conceptos:
 7. Selección natural
 8. Herencia
 9. Variación
-
-## Tecnologías
-
-- Python
-- Biblioteca [PyGAD](https://pygad.readthedocs.io)
